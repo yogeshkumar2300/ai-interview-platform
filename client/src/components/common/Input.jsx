@@ -2,6 +2,7 @@ const Input = ({
   label,
   type = "text",
   placeholder,
+  className = "",
   ...props
 }) => {
   return (
@@ -15,17 +16,7 @@ const Input = ({
       <input
         type={type}
         placeholder={placeholder}
-        className="
-          rounded-xl
-          border
-          border-slate-300
-          px-4
-          py-3
-          outline-none
-          focus:border-blue-500
-          focus:ring-2
-          focus:ring-blue-200
-        "
+        className={`rounded-xl border border-slate-300 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-200 ${className}`}
         {...props}
       />
     </div>
