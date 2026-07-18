@@ -1,6 +1,6 @@
 const Card = ({ children }) => {
   return (
-    <div className="rounded-2xl bg-white p-8 shadow-lg">
+    <div className="rounded-3xl bg-white p-8 shadow-xl border border-slate-200">
       {children}
     </div>
   );
