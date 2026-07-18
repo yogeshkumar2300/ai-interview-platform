@@ -6,8 +6,8 @@ const Button = ({
   className = "",
   onClick,
 }) => {
-  const baseStyle =
-    "w-full rounded-xl px-4 py-3 font-semibold transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50";
+const baseStyle =
+  "w-full h-12 rounded-xl px-4 text-base font-semibold transition-all duration-200 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 disabled:active:scale-100";
 
   const variants = {
     primary: "bg-blue-600 text-white hover:bg-blue-700",
